@@ -1,0 +1,3 @@
+import "./globals.css";
+export const metadata={title:"Samah Mahran Couture — Demo Salon | سماح مهران",description:"Unofficial demo concept: appointment-first bridal & evening couture salon, Sheikh Zayed. Rent vs buy catalogue, estimated demo prices."};
+export default function RootLayout({children}){return(<html lang="ar" dir="rtl"><head><link rel="preconnect" href="https://fonts.googleapis.com"/><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"/></head><body>{children}</body></html>);}
